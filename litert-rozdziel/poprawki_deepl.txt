@@ -454,3 +454,18 @@ zmyśliłbym się => zamyśliłbym się
 zmyśliłaby się => zamyśliłaby się
 zmyśliłby się => zamyśliłby się
 zmyślić się => zamyślić się
+
+# Fraza "do ktorej nigdy nie bede wygladac" (DeepL tlumaczy "look like" jako wygladac, ma byc "byc podobna"): zgloszone przez Darka 2026-11-29 (ChloeKendall Breast Intentions)
+# Reguly tylko z kotwica "do ktorej/ktorego/ktorych" (samo "nie bede wygladac" bywa poprawne, np. "nie bede wygladac dobrze"). Rodzaj: zenski ("podobna") dla bede/bedziesz/bedzie, "podobne" dla bedziemy/beda; forma meska wymaga osobnej decyzji.
+do której nigdy nie będę wyglądać => do której nigdy nie będę podobna
+do której nigdy nie będziesz wyglądać => do której nigdy nie będziesz podobna
+do której nigdy nie będzie wyglądać => do której nigdy nie będzie podobna
+do której nigdy nie będziemy wyglądać => do której nigdy nie będziemy podobne
+do której nigdy nie będą wyglądać => do której nigdy nie będą podobne
+do którego nigdy nie będę wyglądać => do którego nigdy nie będę podobna
+do którego nigdy nie będziesz wyglądać => do którego nigdy nie będziesz podobna
+do którego nigdy nie będzie wyglądać => do którego nigdy nie będzie podobna
+do których nigdy nie będę wyglądać => do których nigdy nie będę podobna
+do których nigdy nie będziesz wyglądać => do których nigdy nie będziesz podobna
+do której nie będę wyglądać => do której nie będę podobna
+do którego nie będę wyglądać => do którego nie będę podobna
