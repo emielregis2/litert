@@ -144,6 +144,10 @@ Cel (decyzja Darka z 2026-10-29): stare tłumaczenie nie może zostać zniszczon
 5. **Tryb awaryjny:** `rozdziel KATALOG --tylko-podmien` podmienia stare nowymi z `_nowe_tlumaczenia` BEZ ponownej kontroli (świadoma decyzja; stare idą do zipa). `--bez-org` (bez kontroli) podmienia od razu, o ile nic nie zgłoszono. Kolejny pełny przebieg `rozdziel` na katalogu z pozostałością w `_nowe_tlumaczenia` zastępuje ją nową.
 `scal` ignoruje podkatalog `_nowe_tlumaczenia` (podkatalogi poza `org` są pomijane).
 
+## Naprawa minimalna pętli (wariant B na żądanie): `naprawa_minimalna.py`
+
+Gdy plik pomocniczy do ponownego tłumaczenia nie wchodzi w grę (np. zawiera słowa rodzinne, zasada o treści) albo Darek mówi „zrób naprawę minimalną”, użyj `python scripts/naprawa_minimalna.py KATALOG` (raport), a po sprawdzeniu `--zapisz`. Skrypt działa na gotowych wynikach `... pl.txt` po `rozdziel` (numery linii z kontroli `rozdziel` są sprzed cięcia na zmianach mówcy, więc w gotowym pliku są przesunięte; skrypt szuka pętli sam). Przed zapisem zrób kopię zapasową zip zmienianych plików do `org` (`<Katalog>_przed_naprawa_petli_<data>.zip`). Zgubionego tekstu nie odtwarza. Po naprawie sprawdź, że liczba linii się nie zmieniła; pełnej kontroli `rozdziel` nie da się wtedy powtórzyć, bo spis został już skasowany przy sprzątaniu.
+
 ## Zmiana nazwy katalogu po scaleniu
 
 Po `scal` katalog bywa przemianowywany (np. `Katalog_3` → `Katalog_4`), a pliki techniczne zachowują stary przedrostek (`Katalog_3_all_N.txt`, `Katalog_3_spis_scalenia.txt`, a zip z DeepL zawiera `Katalog_3_all_N pl.txt`). `rozdziel` sam to obsługuje: gdy nie ma spisu o nazwie katalogu, a w katalogu (przy `--tylko-sprzatanie` także w `org`) leży dokładnie jeden `*_spis_scalenia.txt`, używa go i wypisuje `INFO: katalog zmienil nazwe po scaleniu`; nazwy serii i tłumaczeń bierze ze spisu. Gdy spisów jest kilka, kończy się błędem z listą. Raport, listy cięć i akapitów dostają już NOWĄ nazwę katalogu.
