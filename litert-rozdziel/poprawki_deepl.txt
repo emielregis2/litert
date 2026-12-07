@@ -469,3 +469,9 @@ do których nigdy nie będę wyglądać => do których nigdy nie będę podobna
 do których nigdy nie będziesz wyglądać => do których nigdy nie będziesz podobna
 do której nie będę wyglądać => do której nie będę podobna
 do którego nie będę wyglądać => do którego nie będę podobna
+
+# Dopisane 2026-12-07
+# Czas przeszly, 3. os. l. mn. rodzaju meskoosobowego od "dyszec" (DeepL daje dyszelili zamiast dyszeli): zgloszone przez Darka ("Dyszelili w zgodzie" -> "Dyszeli w zgodzie"); formy z -smy/-scie dopisane z analogii (jak gryzili); formy z przedrostkami czekaja na skan korpusu
+dyszelili => dyszeli
+dyszeliliśmy => dyszeliśmy
+dyszeliliście => dyszeliście
